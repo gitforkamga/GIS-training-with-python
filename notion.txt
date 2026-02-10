@@ -1,0 +1,7 @@
+Date du 10 Fev 20226
+Cours 1 : Introduction a git et hithub
+Enseignant : Mr Christian
+Description :
+	By Falone:
+		- Nous avons vue a quoi sert Git, son utilisation, comment creer des branches
+		
