@@ -1,1 +1,3 @@
 Excercice 1 : Introdcuction a git et GitHub
+
+A quoi sert git et citer quelque plateformes qui uitilisent git
