@@ -4,4 +4,10 @@ Enseignant : Mr Christian
 Description :
 	By Falone:
 		- Nous avons vue a quoi sert Git, son utilisation, comment creer des branches
+	By Stanley :
+		-  Nous faire le cours sur l'introduction sur git et GitHub. Git est un outil de versioning permettant de patager des scripts...etc
+- Nous avons vue la notion de depot, et les types (depot en ligne et depot en local
+- Nous avonms vue quelques fonctionbalités git
+		git init : pour initier un depot
+		git status : pour voir le status du depot initier
 		
